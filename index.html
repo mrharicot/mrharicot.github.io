@@ -110,6 +110,35 @@
       <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
 
 
+        <tr onmouseout="quark_stop()" onmouseover="quark_start()" >
+          <td width="25%">
+            <div class="one">
+            <div class="two" id="quark_image"><img src='images/quark/depth.jpg'></div>
+            <img src='images/quark/color.jpg'>
+            </div>
+            <script type="text/javascript">
+            function quark_start() {
+            document.getElementById('quark_image').style.opacity = "1";
+            }
+            function quark_stop() {
+            document.getElementById('quark_image').style.opacity = "0";
+            }
+            quark_stop()
+            </script>
+          </td>
+          <td valign="top" width="75%">
+            <p><a href="https://quark-3d.github.io/">
+            <papertitle>Quark: Real-time, High-resolution, and General Neural View Synthesis</papertitle></a><br>
+            John Flynn, Michael Broxton, Lukas Murmann, Lucy Chai, Matthew DuVall, <strong>Clément Godard</strong>, Kathryn Heal, Srinivas Kaza, Stephen Lombardi, Xuan Luo, Supreeth Achar, Kira Prabhu, Tiancheng Sun, Lynn Tsai, Ryan Overbeck<br>
+            <em>SIGGRAPH Asia</em>, 2024<br>
+            <a href="https://quark-3d.github.io/">project page</a> /
+            <a href="https://arxiv.org/abs/2411.16680">paper</a> /
+            <a href="https://youtu.be/w9Oqhaqbsyo">video</a>
+            <p>We present a real-time, high-resolution neural view synthesis system capable of rendering novel views of general dynamic scenes.</p>
+          </td>
+        </tr>
+
+
         <tr onmouseout="simplerecon_stop()" onmouseover="simplerecon_start()" >
           <td width="25%">
             <div class="one">
