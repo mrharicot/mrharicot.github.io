@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!--link rel="icon" href="../../favicon.ico"-->
+
+    <title>Clément Godard | Stuff</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/stuff.css" rel="stylesheet">
+  </head>
+
+  <body style="background-color: #7EA4B7;">
+
+    <div class="container">
+      <h2>stuff</h2>
+
+      <!-- Main component for a primary marketing message or call to action -->
+      <div class="jumbotron" id="about" style="border-radius:10px;padding-top: 12px;">
+        <h2>myrtille</h2>
+        I always wanted to write a proper physically-based path tracer. So during summer 2015 I started writing myrtille (sorry for the bad pun) only using C++11, the STL and OpenMP. I stopped after getting a diffuse path tracer to render fast enough. I still plan to come back at some point and add a better handling of materials and change my vector class to hopefully allow automatic vectorization to work.<br>
+        You can find the source code <a href="http://github.com/mrharicot/myrtille">here</a><br>
+        Here are some progress pics (hover for some description):
+        <br>
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out.png" >
+              <img src="stuff/myrtille/out.png" class="img-thumbnail" title="first triangle!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (1).png">
+              <img src="stuff/myrtille/out (1).png" class="img-thumbnail" title="now a torus" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out 2.png">
+              <img src="stuff/myrtille/out 2.png" class="img-thumbnail"  title="2 for the price of 1: shading + cornell!" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (1) 2.png" >
+              <img src="stuff/myrtille/out (1) 2.png" class="img-thumbnail" title="first test of ambient occlusion" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (2).png">
+              <img src="stuff/myrtille/out (2).png" class="img-thumbnail" title="moar samples!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out_2.png">
+              <img src="stuff/myrtille/out_2.png" class="img-thumbnail"  title="longer range" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (3).png" >
+              <img src="stuff/myrtille/out (3).png" class="img-thumbnail" title="loading PLY done!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out.jpg">
+              <img src="stuff/myrtille/out.jpg" class="img-thumbnail" title="caught a bunny in my box. The BVH was working by now." style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (1).jpg">
+              <img src="stuff/myrtille/out (1).jpg" class="img-thumbnail"  title="Stanford Dragon" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (4).png" >
+              <img src="stuff/myrtille/out (4).png" class="img-thumbnail" title="BVH stress test!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/lucy.png">
+              <img src="stuff/myrtille/lucy.png" class="img-thumbnail" title="Lucy's turn now. Looks like there is some NaNing going on" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (5).png">
+              <img src="stuff/myrtille/out (5).png" class="img-thumbnail"  title="first test in Sponza, had to fix my OBJ loading function" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (6).png" >
+              <img src="stuff/myrtille/out (6).png" class="img-thumbnail" title="Found a bug in my BVH traversal!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (7).png">
+              <img src="stuff/myrtille/out (7).png" class="img-thumbnail" title="*some* color!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (8).png">
+              <img src="stuff/myrtille/out (8).png" class="img-thumbnail"  title="better?" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (9).png" >
+              <img src="stuff/myrtille/out (9).png" class="img-thumbnail" title="eerrrm. maybe not." style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (10).png">
+              <img src="stuff/myrtille/out (10).png" class="img-thumbnail" title="AA working!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/first.png">
+              <img src="stuff/myrtille/first.png" class="img-thumbnail"  title="First multi-bounce working, there's definitely something wrong" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (11).png" >
+              <img src="stuff/myrtille/out (11).png" class="img-thumbnail" title="WHOOP WHOOP!" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (12).png">
+              <img src="stuff/myrtille/out (12).png" class="img-thumbnail" title="With even more bunnies now. My light sampling was wrong, if you look at the illumination on the walls it stops halfway" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (13).png">
+              <img src="stuff/myrtille/out (13).png" class="img-thumbnail"  title="FIXED!" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/2015-07-15.png" >
+              <img src="stuff/myrtille/2015-07-15.png" class="img-thumbnail" title="I quite like this one." style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/sponza_nan.png">
+              <img src="stuff/myrtille/sponza_nan.png" class="img-thumbnail" title="sponza NaNing everywhere. Turns out I had a bug in my light sampling (again...)" style="height:256px;">
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-4">
+            <a href="stuff/myrtille/out (14).png">
+              <img src="stuff/myrtille/out (14).png" class="img-thumbnail"  title="The fireflies are caused by the geometry term becoming way too large when the light touches the floor. This can be solved by either clamping (and introducing bias) or simply by avoiding having the light touching geometry :D" style="height:256px;">
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="jumbotron" id="about" style="border-radius:10px;padding-top: 12px;">
+        <h2>woodworking nerd edition</h2>
+        Here is a box I made in 2013 for a friend. As he is a geek himself I thought it would be interesting to make the box mostly by coding.<br>
+        The model was generated using Python in Maya (and this was way more painful than it should be). The top follows as sine surface and the pixels have a random elevation from it.<br>
+        The machining was done on birch wood at the <a href="http://www.instituteofmaking.org.uk/">Institute of Making</a> with (big) help from <a href="http://www.richardgamester.com/">Rich</a>.
+        <br>
+        <br>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0610.jpg" class="img-thumbnail"  title="first machining test with a flat surface">
+          </div>
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0612.jpg" class="img-thumbnail"  title="result. it wasn't the finest precision possible">
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0613.jpg" class="img-thumbnail"  title="test close-up">
+          </div>
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0621.jpg" class="img-thumbnail"  title="bottom done. The final pass took a few hours, it is scaringly smooth!">
+          </div>
+
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0620.jpg" class="img-thumbnail"  title="machining the bottom of the final box">
+          </div>
+
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0622.jpg" class="img-thumbnail"  title="inside of the top part. It is an ellipsoid intersecting at the 4 corners.">
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0623.jpg" class="img-thumbnail"  title="machining the outside of the top. this took 12 hours...">
+          </div>
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0634.jpg" class="img-thumbnail"  title="Done! Just need to put on the hinges">
+          </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0635.jpg" class="img-thumbnail"  title="both insides">
+          </div>
+          <div class="col-xs-12 col-md-6">
+            <img src="stuff/box/IMG_0636.jpg" class="img-thumbnail"  title="finished product, after staining it with oil">
+          </div>
+        </div>
+
+      </div>
+
+      <h2 style="text-align: right;"><a href="index.html">back<a></h2>
+        <br>
+        <br>
+
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery.min.js"><\/script>')</script>
+    <script src="js/bootstrap.min.js"></script>
+
+  </body>
+</html>
